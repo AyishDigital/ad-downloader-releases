@@ -1,1 +1,2 @@
-# ad-downloader-releases
+© 2026 Ayish_Digital_Software — AD DOWNLOADER
+Perisian ini dibangunkan sebagai utiliti muat turun audio dan video untuk kegunaan peribadi atau media yang anda miliki kebenaran untuk menyimpannya. Segala hak cipta lagu, video, strim, dan kandungan asal adalah milik pencipta atau pemegang hak masing-masing. Pengguna bertanggungjawab sepenuhnya terhadap pautan yang dimasukkan serta pematuhan undang-undang hak cipta dan syarat platform berkaitan. Pengubahsuaian atau pengedaran semula bungkusan ini tanpa kebenaran adalah tidak digalakkan.
